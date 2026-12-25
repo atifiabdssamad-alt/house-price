@@ -52,8 +52,8 @@ stages:
       size: 10093
     - path: models/preprocessor.pkl
       hash: md5
-      md5: 72282055c0fad7f095bb668b74f116c9
-      size: 3815
+      md5: 075289c942f28015d9f2d93437e19768
+      size: 3795
   train:
     cmd: python src/models/train.py
     deps:
@@ -63,12 +63,12 @@ stages:
       size: 10093
     - path: models/preprocessor.pkl
       hash: md5
-      md5: 72282055c0fad7f095bb668b74f116c9
-      size: 3815
+      md5: 075289c942f28015d9f2d93437e19768
+      size: 3795
     - path: src/models/train.py
       hash: md5
-      md5: 0dd0d41ec797c414f0f4634b0c1e7a40
-      size: 13736
+      md5: 00a1a61737a203f77ada1451482079b0
+      size: 12105
     params:
       params.yaml:
         data.test_size: 0.2
@@ -77,16 +77,16 @@ stages:
         model.experiment_name: house-price-prediction
         train.model: random_forest
         train.random_forest:
-          n_estimators: 50
+          n_estimators: 100
           max_depth: 10
           min_samples_split: 2
         train.random_state: 42
     outs:
     - path: metrics.json
       hash: md5
-      md5: 9cf4b36f64b8a2434b33e62466959b6c
-      size: 64
+      md5: 3fdd29dad74df871b18459971f801741
+      size: 65
     - path: models/model.pkl
       hash: md5
-      md5: 07037f87b45321c15f7143c1e7291a33
-      size: 420481
+      md5: 6b08fe54c852e579b3e83cbcc870bbee
+      size: 843409

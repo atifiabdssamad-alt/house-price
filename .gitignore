@@ -54,5 +54,5 @@ reports/*.json
 
 # -------- Logs --------
 *.log
-logs/
-
+logs/ 
+.venv312
